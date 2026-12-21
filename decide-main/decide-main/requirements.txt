@@ -1,0 +1,11 @@
+# Dipatok ke versi yang sudah diuji: uji regresi 119 lulus / 0 gagal pada
+# Streamlit 1.68.0 (pandas 3.0.2, altair 6.1.0) dan 1.57.0.
+# Jangan kembali ke "streamlit>=1.40": Streamlit Cloud akan memasang versi
+# terbaru otomatis, dan perubahan perilaku widget/session_state di versi baru
+# pernah membuat aplikasi eror (StreamlitWidgetAlreadyInstantiatedError).
+streamlit==1.68.0
+pandas>=2.0,<4
+altair>=5.0,<7
+# Driver Postgres untuk akun permanen (Supabase/Neon) — dipakai hanya bila
+# DATABASE_URL diisi di secrets; tanpa itu aplikasi tetap memakai SQLite.
+psycopg2-binary>=2.9

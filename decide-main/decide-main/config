@@ -1,0 +1,12 @@
+```toml
+   [theme]
+   base = "light"
+   primaryColor = "#FFD84A"
+   backgroundColor = "#FFF8E8"
+   secondaryBackgroundColor = "#EFE7D2"
+   textColor = "#121212"
+   font = "sans serif"
+
+   [browser]
+   gatherUsageStats = false
+   ```
